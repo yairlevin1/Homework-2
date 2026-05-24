@@ -25,8 +25,3 @@ in the same folder as the notebook.
 - `figures/` — all generated plots saved as PNG files.
 - `outputs/` — exported CSV tables used in the analysis.
 
-## How to run
-Install the Python packages listed in `requirements.txt`, then run all notebook cells from top to bottom. The notebook uses 5-fold cross-validation and may take a few minutes to run because it trains several models.
-
-## Notes
-The work follows the assignment requirement that all model analyses use k-fold cross-validation. Detailed error analysis is based on out-of-fold predictions, so every prediction analyzed was made on data that was not used to fit that fold's model.
